@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+test_temp/
+test_batch_temp/
+test_batch_out/
